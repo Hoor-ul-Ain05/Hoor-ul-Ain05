@@ -10,7 +10,6 @@
   </a>
 </p>
 📍 Islamabad, Punjab, Pakistan  
----
 
 ## 🚀 About Me  
 -  BS Computer Science Student (Expected 2028)  
